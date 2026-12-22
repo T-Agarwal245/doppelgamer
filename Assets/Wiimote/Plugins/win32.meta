@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Wiimote/Plugins/win32.meta
+guid: 1862e186a046847a68cefb98d80e4e2c
+folderAsset: yes
+timeCreated: 1428204712
+licenseType: Free
+========
+guid: cedf46fe483ed4b1393e4c761f18e98c
+folderAsset: yes
+>>>>>>>> tanmay:Assets/images.meta
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

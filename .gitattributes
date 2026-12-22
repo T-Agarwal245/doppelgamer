@@ -1,0 +1,12 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Third-party code and docs: leave out of GitHub's language stats
+Unity-Wiimote-1.1/** linguist-vendored
+Assets/Wiimote/** linguist-vendored
+Assets/TextMesh?Pro/** linguist-vendored
+Assets/StreamingAssets/tts_server/sparktts/** linguist-vendored
+Assets/StreamingAssets/tts_server/cli/** linguist-vendored
+
+# Shell scripts must keep Unix line endings
+*.sh text eol=lf
