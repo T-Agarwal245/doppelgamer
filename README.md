@@ -24,7 +24,7 @@ Unity starts Python through a small launcher: `run_python.bat` on Windows (which
 1. Clone the repo with Git LFS installed, so the voice model weights (about 3.9 GB) come down with it:
    ```bash
    git lfs install
-   git clone <repository-url>
+   git clone https://github.com/T-Agarwal245/doppelgamer.git
    ```
    Without LFS, download the weights instead by running `python install_model.py` in `Assets/StreamingAssets/tts_server`.
 2. Install the Python packages:
@@ -36,8 +36,12 @@ Unity starts Python through a small launcher: `run_python.bat` on Windows (which
 
 Voice generation uses an Apple Silicon or NVIDIA GPU if one is available, and the CPU otherwise, so creating a new player's voice lines can take a few minutes. If voice generation fails, the game still runs; the doppels just stay quiet.
 
+## Team
+
+A team project by Ben Rall, Tanmay Agarwal, Harry Crane and Helen Slater, built together over the weekend of the hackathon.
+
 ## Privacy
 
 This repository intentionally contains no bundled player photos, voice-reference recordings or generated player speech. New player photos, voice recordings, names, and generated speech are saved locally in Unity's `Application.persistentDataPath` when you create a character. Get consent before capturing another person's face or voice. To remove local player data, close the game and delete its `playerdata` folder and temporary `face.png`, `icon.png`, `material.png`, and `recorded_audio.wav` files from that application data directory. Never commit these files or copy them into the project.
 
-The original hackathon team and third-party copyright attributions are preserved by the applicable licences. Released under the [MIT License](LICENSE).
+Forked from the original hackathon repo, [benjaminrall/bath-hack-2025](https://github.com/benjaminrall/bath-hack-2025). Released under the [MIT License](LICENSE).
